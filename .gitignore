@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Artefactos de compilación
+build/
+dist/
+*.spec
+
+# Configuración local de herramientas
+.commandcode/
+
+# ffmpeg: se distribuye en Releases, no en el historial (>100 MB)
+vendor/ffmpeg/*.exe
