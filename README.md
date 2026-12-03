@@ -232,6 +232,16 @@ ezmpeg/
 
 ---
 
+## Licencia
+
+El código de EZmpeg se distribuye bajo la **licencia MIT**. Consulta el archivo
+[`LICENSE`](LICENSE). Puedes usar, modificar y redistribuir el proyecto citando
+la autoría original.
+
+La licencia MIT se aplica **solo al código de este repositorio**. Los binarios de
+ffmpeg que se descargan o que van incluidos en el ejecutable tienen su propia
+licencia, descrita a continuación.
+
 ## Aviso sobre ffmpeg y la GPL
 
 Los binarios de ffmpeg **no forman parte de este repositorio**. Se distribuyen
