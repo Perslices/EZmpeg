@@ -1,0 +1,14 @@
+# Normaliza los finales de línea en todos los sistemas
+* text=auto eol=lf
+
+# Scripts de PowerShell: CRLF, porque Windows PowerShell 5.1 tiene problemas con LF
+*.ps1 text eol=crlf
+
+# Binarios (no se tocan)
+*.exe binary
+*.zip binary
+
+# Dependencias y recursos de Python
+*.py text
+*.json text
+*.md text
